@@ -10,7 +10,7 @@ coroutine = "1.11.0"
 lifecycle = "2.11.0"
 testServices = "1.6.0"
 sqlDelight = "2.4.1"
-mockk = "1.14.11"
+mockk = "1.14.12"
 ndk = "29.0.14206865"
 car-app = "1.7.0"
 
