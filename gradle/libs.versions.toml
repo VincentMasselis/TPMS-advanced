@@ -22,7 +22,7 @@ android-gradle-plugin = "com.android.tools.build:gradle:9.3.2"
 androidx-appcompat = "androidx.appcompat:appcompat:1.8.0"
 androidx-arch-core-testing = "androidx.arch.core:core-testing:2.2.0"
 androidx-camera2-core = "androidx.camera:camera-camera2:1.7.0"
-androidx-camera2-lifecycle = "androidx.camera:camera-lifecycle:1.6.1"
+androidx-camera2-lifecycle = "androidx.camera:camera-lifecycle:1.7.0"
 androidx-camera2-mlkitvision = "androidx.camera:camera-mlkit-vision:1.7.0"
 androidx-compose-bom = "androidx.compose:compose-bom:2026.09.00"
 androidx-car-app = { module = "androidx.car.app:app", version.ref = "car-app" }
